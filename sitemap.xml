@@ -1,8 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ncorse-create.github.io/homedin-website/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://ncorse-create.github.io/homedin-website/</loc><xhtml:link rel="alternate" hreflang="en" href="https://ncorse-create.github.io/homedin-website/"/><xhtml:link rel="alternate" hreflang="es-US" href="https://ncorse-create.github.io/homedin-website/es/"/></url>
   <url><loc>https://ncorse-create.github.io/homedin-website/realtors.html</loc></url>
   <url><loc>https://ncorse-create.github.io/homedin-website/support.html</loc></url>
   <url><loc>https://ncorse-create.github.io/homedin-website/privacy.html</loc></url>
   <url><loc>https://ncorse-create.github.io/homedin-website/terms.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/hvac-filter-schedule.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/flush-water-heater.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/clean-dryer-vent.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/winter-freeze-pipe-prep.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/clean-gutters-safely.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/test-smoke-co-detectors.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/check-sump-pump.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/clean-refrigerator-coils.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/water-shutoff-valve-guide.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/guides/spring-home-maintenance-checklist.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/quote-check.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/handover.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/centriq.html</loc></url>
+  <url><loc>https://ncorse-create.github.io/homedin-website/es/</loc><xhtml:link rel="alternate" hreflang="en" href="https://ncorse-create.github.io/homedin-website/"/><xhtml:link rel="alternate" hreflang="es-US" href="https://ncorse-create.github.io/homedin-website/es/"/></url>
 </urlset>
