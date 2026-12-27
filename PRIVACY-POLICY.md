@@ -149,9 +149,9 @@ HomedIn is for US homeowners, and HomedIn AI is available in the United States a
 
 ### This website
 
-This website collects nothing: **no analytics, no cookies and no third-party scripts**. Its fonts and images are served from the site itself. It's hosted on GitHub Pages, and like any web host, GitHub may log technical information such as IP addresses to run and secure its service. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). <!-- TODO(Noah): update this paragraph if the site moves to a custom domain or another host (plan open question 3). -->
+This website collects nothing: **no analytics, no cookies and no third-party scripts**. Its fonts and images are served from the site itself. It's hosted on GitHub Pages, and like any web host, GitHub may log technical information such as IP addresses to run and secure its service. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-If you email us, including through the support page, which opens your own email app, we receive your email address and whatever you include. We use it only to help you and delete it when it's no longer needed. <!-- TODO(Noah): confirm the support-email retention period. -->
+If you email us, including through the support page, which opens your own email app, we receive your email address and whatever you include. We use it only to help you and delete it when it's no longer needed.
 
 ## 5. How long information is kept
 
@@ -201,4 +201,4 @@ If we change this policy, we'll update the effective date above and post the new
 Questions about privacy? Contact **Persue Apps LLC**:  
 Email: [persueapps@gmail.com](mailto:persueapps@gmail.com)  
 Support page: [HomedIn Support](support.html)
-<!-- TODO(Noah): add a mailing address for the LLC if you want one listed. -->
+

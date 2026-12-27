@@ -18,15 +18,22 @@ Static HTML, CSS and vanilla JS. No build step and no third-party scripts. Plus 
 | `terms.html` | Terms of Use (draft, see below) |
 | `PRIVACY-POLICY.md` | Plain Markdown copy of the Privacy Policy |
 | `TERMS.md` | Plain Markdown copy of the Terms of Use |
+| `sitemap.xml` | Sitemap of the public pages |
+| `robots.txt` | Allows crawling and points to the sitemap |
 
-## Before launch: placeholders to replace
+## Pricing and remaining placeholders
 
-Search the HTML for `data-placeholder` and `TODO(Noah)`.
+HomedIn 2.0 is live on the US App Store. The pricing section (`index.html`, `#pricing`) lists:
 
-- **Pricing** (`index.html`, `#pricing`). No prices are published on purpose because pricing isn't final. The current proposal is kept in an HTML comment above the section.
+- **Free:** 15 AI credits to start, then 5 credits a month. A quote check uses 5 credits.
+- **HomedIn+:** $5.99/month or $49.99/year, with a 7-day free trial and 150 AI credits a month.
+- **Existing Pro owners** keep the access they bought. The old Pro plans are not advertised to new buyers.
+
+The same prices are in the page's structured data (JSON-LD) and in the Terms of Use. `sitemap.xml` and `robots.txt` point to the GitHub Pages site.
+
+Still marked with `data-placeholder`:
 - **Support email** is `persueapps@gmail.com`, matching the app's `HelpCopy.supportAddress`. Change it in `support.html`, `privacy.html`, `realtors.html` and `PRIVACY-POLICY.md` if you move to a HomedIn domain address.
 - **Domain.** Canonical and Open Graph URLs point to `https://ncorse-create.github.io/homedin-website/`. If you add a custom domain, update those `<meta>`/`<link rel="canonical">` tags and add a `CNAME` file.
-- **"Coming in HomedIn 2.0"** chips on the AI sections. Remove them once 2.0 is live.
 - **Realtor program** (gift codes, co-branding, early-access list) is planned, not built yet.
 - **Testimonials**: a hidden `#testimonials` section is ready. Only add real quotes you have permission to use.
 - **Privacy Policy** is a draft and not legal advice. Have it reviewed before publishing, and keep `privacy.html`, `PRIVACY-POLICY.md`, the in-app consent text, the App Privacy answers and `PrivacyInfo.xcprivacy` saying the same thing.

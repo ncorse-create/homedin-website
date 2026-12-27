@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ncorse-create.github.io/homedin-website/sitemap.xml

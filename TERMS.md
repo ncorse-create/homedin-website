@@ -53,7 +53,7 @@ If a **free trial** is offered (including a 7-day trial of HomedIn+), the app wi
 
 **Cancellation.** Manage or cancel in **Settings > [your name] > Subscriptions** on your iPhone or iPad, or as Apple describes in [Manage your subscriptions](https://support.apple.com/en-us/HT202039). Canceling stops the next renewal; you typically keep access until the current period ends. Refunds, if any, are handled by Apple under Apple's policies.
 
-Current prices, if any, are shown in the App Store and in the app before you purchase. Apple's Licensed Application End User License Agreement also applies to these purchases.
+HomedIn+ is $5.99 a month or $49.99 a year in the US, and the price is shown in the App Store and in the app before you purchase. Apple's Licensed Application End User License Agreement also applies to these purchases.
 
 ## 8. This website
 
