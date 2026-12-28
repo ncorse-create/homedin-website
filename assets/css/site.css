@@ -558,3 +558,20 @@ footer{border-top:1px solid var(--hair);padding:56px 0 40px;font-size:15px}
   .house-file table,.house-file tr{break-inside:avoid;page-break-inside:avoid}
   a{color:inherit}
 }
+
+/* SEO tools: store links, decoder and lifespan results */
+.store-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.store-row .btn{height:52px;font-size:15.5px;padding:0 22px}
+.tool-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 8px}
+.tool-facts .fact{background:var(--bg);border-radius:18px;padding:14px 16px}
+.tool-facts .fact small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.tool-facts .fact b{display:block;font-size:16.5px;margin-top:4px;line-height:1.35}
+.wh-cand+.wh-cand{border-top:1px solid var(--hair);margin-top:22px;padding-top:8px}
+.life-meter{position:relative;height:14px;border-radius:7px;background:var(--bg2);margin:18px 0 0;overflow:visible}
+.life-fill{height:100%;border-radius:7px;background:linear-gradient(90deg,#8FB89B,var(--coral))}
+.life-band{position:absolute;top:-5px;width:3px;height:24px;border-radius:2px;background:var(--ink)}
+.guide-group{margin:34px 0 16px;font-size:22px}
+@media (max-width:640px){.tool-facts{grid-template-columns:1fr}}
+/* keep wide tables scrolling inside their card on small screens */
+.guide-layout > *{min-width:0}
+.guide .table-scroll,.tool .table-scroll{max-width:100%}
